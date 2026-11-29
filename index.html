@@ -1,229 +1,409 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN"
-  "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<link rel="shortcut icon" href="myIcon.ico">
-<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jialiang Wang's Homepage</title>
+  <meta name="description" content="Jialiang Wang is a joint Ph.D. student at Harbin Institute of Technology and City University of Hong Kong working on Trustworthy Machine Learning, learning with imperfect data, and LLM post-training.">
+  <meta name="keywords" content="Jialiang Wang, Wang Jialiang, HIT, CityU, Trustworthy Machine Learning, LLM post-training">
+  <meta name="google-site-verification" content="yy_3iiS_X6pJdegdwitJMrH0LRLHXwpjrV9RKLXxKjg">
+  <link rel="icon" type="image/png" href="figs/w.png">
 
-<meta name="keywords" content="Jialiang Wang, Wang Jialiang, HIT, CityU"> 
-<link rel="icon" type="image/png" href="figs/w.png">
-<meta name="description" content="Jialiang Wang's Homepage">
-<meta name="google-site-verification" content="yy_3iiS_X6pJdegdwitJMrH0LRLHXwpjrV9RKLXxKjg" />
-<link rel="stylesheet" href="jemdoc.css" type="text/css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,600&display=swap" rel="stylesheet">
 
-<title>Jialiang Wang's Homepage</title>
-<!-- <style>
-    .smaller-image {
-      width: 20%;
-    }
-</style> -->
-
-
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="main.js"></script>
 </head>
-<body>
-<div id="layout-content" style="margin-top:25px">
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to content</a>
 
+  <header class="site-header" data-scrolled="false">
+    <div class="container header-inner">
+      <a class="site-wordmark" href="#top">Jialiang Wang</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#biography">Biography</a>
+        <a href="#publications">Publications</a>
+        <a href="#education">Education</a>
+        <a href="#services">Services</a>
+        <a href="#awards">Awards</a>
+      </nav>
+    </div>
+  </header>
 
-
-
-<table>
-      <tr>
-        <td>
-          <img width="160" src="figs/photo.jpg" style="border: 1.5px solid black;">
-        </td>
-        <td width="80"></td>
-        <td width="670">
-          <div id="toptitle">
-            <h1>Jialiang Wang &nbsp; 王嘉良</h1>
-          </div>
-		  <h3>Ph.D. student
-		  </h3>
-		  <!-- Computer Science and Technology -->
-          <p>
-            Harbin Institute of Technology<br>
-			City University of Hong Kong<br>
-		  </p>
-		  <p>
-            <i class="fa-solid fa-envelope"></i> Email: cswjl@stu.hit.edu.cn<br>
-            <i class="fa-brands fa-github"></i> <b><a href="https://github.com/cswjl">Github</a></b>
+  <main id="main-content" class="container">
+    <!-- Scholarly Identity Masthead -->
+    <section class="masthead" aria-labelledby="profile-name">
+      <div class="masthead-grid">
+        <div class="masthead-identity">
+          <h1 id="profile-name" class="masthead-name">
+            <span>Jialiang Wang</span>
+            <span class="name-zh" lang="zh-Hans">王嘉良</span>
+          </h1>
+          <p class="masthead-role">Ph.D. student</p>
+          <p class="masthead-affiliations">
+            <span class="affil-item">Harbin Institute of Technology</span><span class="affil-sep" aria-hidden="true">/</span><span class="affil-item">City University of Hong Kong</span>
           </p>
-        </td>
-      </tr>
-</table>
 
-<h2>Biography</h2>
-<p>
-	Hi! I am a joint  Ph.D. student in Computer Science at Harbin Institute of Technology (HIT) and City University of Hong Kong (CityUHK), advised by
-	<b><a href="https://homepage.hit.edu.cn/xmliu">Prof. Xianming Liu</a></b> and
-	<b><a href="https://hlli1991.github.io">Prof. Haoliang Li</a></b>. I received my B.Eng. from Dalian University of Technology in 2023.
-</p>
-<p>	
-	My research interest is <b>Trustworthy Machine Learning</b>, especially learning with imperfect data and LLM post-training. 
-	
-	Please contact me if you'd like to discuss with me.
+          <dl class="contact-ledger">
+            <div class="contact-row">
+              <dt>Email</dt>
+              <dd>
+                <span class="email-group">
+                  <a class="email-link" href="mailto:cswjl@stu.hit.edu.cn">cswjl@stu.hit.edu.cn</a>
+                  <button class="copy-btn" type="button" data-copy="cswjl@stu.hit.edu.cn" aria-label="Copy HIT email address" title="Copy email">
+                    <svg class="icon-copy" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                    </svg>
+                    <svg class="icon-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                  </button>
+                </span>
+                <span class="email-group">
+                  <a class="email-link" href="mailto:jwang3467-c@my.cityu.edu.hk">jwang3467-c@my.cityu.edu.hk</a>
+                  <button class="copy-btn" type="button" data-copy="jwang3467-c@my.cityu.edu.hk" aria-label="Copy CityUHK email address" title="Copy email">
+                    <svg class="icon-copy" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                    </svg>
+                    <svg class="icon-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                  </button>
+                </span>
+                <span id="copy-feedback" class="copy-feedback" role="status" aria-live="polite"></span>
+              </dd>
+            </div>
 
+            <div class="contact-row">
+              <dt>Code</dt>
+              <dd>
+                <a class="profile-link" href="https://github.com/cswjl" target="_blank" rel="noopener noreferrer">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.27-.01-1.17-.02-2.13-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"></path>
+                  </svg>
+                  <span>github.com/cswjl</span>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7"></path>
+                    <path d="M8 7h9v9"></path>
+                  </svg>
+                </a>
+              </dd>
+            </div>
+          </dl>
+        </div>
 
-</p>
+        <figure class="portrait-frame">
+          <img src="figs/photo.jpg" alt="Portrait of Jialiang Wang" width="827" height="1063" fetchpriority="high">
+        </figure>
+      </div>
+    </section>
 
+    <!-- Biography -->
+    <section id="biography" class="monograph-section" aria-labelledby="heading-biography">
+      <div class="section-grid">
+        <div class="section-rail">
+          <h2 id="heading-biography" class="section-heading">Biography</h2>
+        </div>
+        <div class="bio-prose">
+          <p>
+            Hi! I am a joint Ph.D. student in Computer Science at Harbin Institute of Technology (HIT) and City University of Hong Kong (CityUHK), advised by
+            <a href="https://homepage.hit.edu.cn/xmliu" target="_blank" rel="noopener noreferrer"><strong>Prof. Xianming Liu</strong></a> and
+            <a href="https://hlli1991.github.io" target="_blank" rel="noopener noreferrer"><strong>Prof. Haoliang Li</strong></a>.
+            I received my B.Eng. from Dalian University of Technology in 2023.
+          </p>
+          <p>
+            My research interest is <strong>Trustworthy Machine Learning</strong>, especially learning with imperfect data and LLM post-training.
+            Please contact me if you'd like to discuss with me.
+          </p>
+        </div>
+      </div>
+    </section>
 
+    <!-- Publications -->
+    <section id="publications" class="monograph-section" aria-labelledby="heading-publications">
+      <div class="section-grid">
+        <div class="section-rail">
+          <h2 id="heading-publications" class="section-heading">Publications</h2>
+          <p class="section-note">* denotes equal contribution</p>
 
+          <div class="pub-filter" role="tablist" aria-label="Filter publications">
+            <button class="pub-filter-btn" type="button" role="tab" data-filter="all" aria-selected="true" tabindex="0">All (6)</button>
+            <button class="pub-filter-btn" type="button" role="tab" data-filter="first" aria-selected="false" tabindex="-1">First author (4)</button>
+          </div>
+          <p id="pub-count-status" class="pub-count-status" aria-live="polite">Showing all 6 papers</p>
+        </div>
 
+        <!-- To add a publication, duplicate an <article class="pub-item"> block below -->
+        <div class="pub-list">
+          <article class="pub-item" data-first-author="true" data-venue="ICML 2026">
+            <button class="pub-figure-btn" type="button" aria-label="Inspect figure for Unbiased Alignment for Large Language Models with Noisy Preferences">
+              <img src="figs/paper/icml2026.png" alt="Ablation win rates of UDPO and alpha-UDPO across 0%, 20%, and 40% preference flip rates" width="1008" height="522" loading="eager">
+              <span class="figure-zoom-cue" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="7"></circle>
+                  <path d="m21 21-4.3-4.3"></path>
+                  <path d="M11 8v6"></path>
+                  <path d="M8 11h6"></path>
+                </svg>
+              </span>
+            </button>
+            <div class="pub-body">
+              <h3 class="pub-title">Unbiased Alignment for Large Language Models with Noisy Preferences</h3>
+              <p class="pub-authors">
+                <span class="author-self">Jialiang Wang</span>, Xianming Liu, Xiong Zhou, Hui Liu, Haoliang Li
+              </p>
+              <p class="pub-venue">
+                International Conference on Machine Learning <span class="venue-abbr">(ICML 2026)</span>
+              </p>
+            </div>
+          </article>
 
+          <article class="pub-item" data-first-author="false" data-venue="CVPR 2026">
+            <button class="pub-figure-btn" type="button" aria-label="Inspect figure for Beyond Heuristic Prompting: A Concept-Guided Bayesian Framework for Zero-Shot Image Recognition">
+              <img src="figs/paper/cvpr2026.png" alt="Averaged top-1 accuracy on eleven datasets comparing CGBC and CGBC Prior across concept numbers" width="1010" height="397" loading="lazy">
+              <span class="figure-zoom-cue" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="7"></circle>
+                  <path d="m21 21-4.3-4.3"></path>
+                  <path d="M11 8v6"></path>
+                  <path d="M8 11h6"></path>
+                </svg>
+              </span>
+            </button>
+            <div class="pub-body">
+              <h3 class="pub-title">Beyond Heuristic Prompting: A Concept-Guided Bayesian Framework for Zero-Shot Image Recognition</h3>
+              <p class="pub-authors">
+                Hui Liu, Kecheng Chen, <span class="author-self">Jialiang Wang</span>, Xianming Liu, Wenya Wang, Haoliang Li
+              </p>
+              <p class="pub-venue">
+                The Conference on Computer Vision and Pattern Recognition <span class="venue-abbr">(CVPR 2026)</span>
+              </p>
+            </div>
+          </article>
 
-<h2>Education </h2>
-<table id="tbExperience" width="100%">
-<tbody>
-	
-	<tr>
-		<td width="90">
-		<img src="./experience/cityu.png" width="60px" style="box-shadow: 4px 4px 8px #ffffff">
-		</td>				
-		<td width="360">
-		<p><b>City University of Hong Kong</b><br>
-		Ph.D. in Electronic Engineering
-		</p>
-		</td>
-		<td>
-		Sep. 2025 - present<br> &nbsp;
-		</td>
-	
-	</tr>
+          <article class="pub-item" data-first-author="true" data-venue="AAAI 2026">
+            <button class="pub-figure-btn" type="button" aria-label="Inspect figure for Variation-Bounded Loss for Noise-Tolerant Learning">
+              <img src="figs/paper/vbl.png" alt="Gradient magnitude and test accuracy curves comparing cross-entropy and variation-bounded cross-entropy" width="994" height="550" loading="lazy">
+              <span class="figure-zoom-cue" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="7"></circle>
+                  <path d="m21 21-4.3-4.3"></path>
+                  <path d="M11 8v6"></path>
+                  <path d="M8 11h6"></path>
+                </svg>
+              </span>
+            </button>
+            <div class="pub-body">
+              <h3 class="pub-title">Variation-Bounded Loss for Noise-Tolerant Learning</h3>
+              <p class="pub-authors">
+                <span class="author-self">Jialiang Wang*</span>, Xiong Zhou*, Xianming Liu, Gangfeng Hu, Deming Zhai, Junjun Jiang, Xiangyang Ji, Haoliang Li
+              </p>
+              <p class="pub-venue">
+                The AAAI Conference on Artificial Intelligence <span class="venue-abbr">(AAAI 2026)</span>
+              </p>
+            </div>
+          </article>
 
-	<tr>
-		<td width="90">
-		<img src="./experience/hit.png" width="60px" style="box-shadow: 4px 4px 8px #ffffff">
-		</td>				
-		<td width="360">
-		<p>
-		<b>Harbin Institute of Technology</b><br>
-		Ph.D. in Computer Science and Technology <br>
-		</p>
-		</td>
-		<td>
-		Sep. 2023 - present<br> &nbsp;
-		</td>	
-	</tr>
+          <article class="pub-item" data-first-author="true" data-venue="ICCV 2025">
+            <button class="pub-figure-btn" type="button" aria-label="Inspect figure for Joint Asymmetric Loss for Learning with Noisy Labels">
+              <img src="figs/jal.png" alt="Feature embedding visualizations comparing cross-entropy and Joint Asymmetric Loss under label noise" width="1582" height="913" loading="lazy">
+              <span class="figure-zoom-cue" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="7"></circle>
+                  <path d="m21 21-4.3-4.3"></path>
+                  <path d="M11 8v6"></path>
+                  <path d="M8 11h6"></path>
+                </svg>
+              </span>
+            </button>
+            <div class="pub-body">
+              <h3 class="pub-title">Joint Asymmetric Loss for Learning with Noisy Labels</h3>
+              <p class="pub-authors">
+                <span class="author-self">Jialiang Wang</span>, Xianming Liu, Xiong Zhou, Gangfeng Hu, Deming Zhai, Junjun Jiang, Xiangyang Ji
+              </p>
+              <p class="pub-venue">
+                International Conference on Computer Vision <span class="venue-abbr">(ICCV 2025)</span>
+              </p>
+            </div>
+          </article>
 
-	<tr>
-		<td width="90">
-		<img src="./experience/dut.png" width="60px" style="box-shadow: 4px 4px 8px #ffffff">
-		</td>				
-		<td width="360">
-		<p>
-			<b>Dalian University of Technology</b><br>
-			B.Eng. in Software Engineering<br>
-		</p>
-		</td>
-		<td>
-		Sep. 2019 - Jun. 2023<br> &nbsp;
-		</td>
-	</tr>
-</tbody>
-</table>
+          <article class="pub-item" data-first-author="true" data-venue="NeurIPS 2024">
+            <button class="pub-figure-btn" type="button" aria-label="Inspect figure for epsilon-Softmax: Approximating One-Hot Vectors for Mitigating Label Noise">
+              <img src="figs/paper/eps-softmax.png" alt="Test accuracies of epsilon-Softmax plus MAE on clean data and 0.8 symmetric label noise across m values" width="840" height="446" loading="lazy">
+              <span class="figure-zoom-cue" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="7"></circle>
+                  <path d="m21 21-4.3-4.3"></path>
+                  <path d="M11 8v6"></path>
+                  <path d="M8 11h6"></path>
+                </svg>
+              </span>
+            </button>
+            <div class="pub-body">
+              <h3 class="pub-title"><var class="math-var">ε</var>-Softmax: Approximating One-Hot Vectors for Mitigating Label Noise</h3>
+              <p class="pub-authors">
+                <span class="author-self">Jialiang Wang*</span>, Xiong Zhou*, Deming Zhai, Junjun Jiang, Xiangyang Ji, Xianming Liu
+              </p>
+              <p class="pub-venue">
+                Annual Conference on Neural Information Processing Systems <span class="venue-abbr">(NeurIPS 2024)</span>
+              </p>
+            </div>
+          </article>
 
+          <article class="pub-item" data-first-author="false" data-venue="ICLR 2024">
+            <button class="pub-figure-btn" type="button" aria-label="Inspect figure for Variance-enlarged Poisson Learning for Graph-based Semi-Supervised Learning with Extremely Sparse Labeled Data">
+              <img src="figs/vpl.png" alt="V-Laplace transition curves across regularization parameters" width="1092" height="690" loading="lazy">
+              <span class="figure-zoom-cue" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="7"></circle>
+                  <path d="m21 21-4.3-4.3"></path>
+                  <path d="M11 8v6"></path>
+                  <path d="M8 11h6"></path>
+                </svg>
+              </span>
+            </button>
+            <div class="pub-body">
+              <h3 class="pub-title">Variance-enlarged Poisson Learning for Graph-based Semi-Supervised Learning with Extremely Sparse Labeled Data</h3>
+              <p class="pub-authors">
+                Xiong Zhou, Xianming Liu, Hao Yu, <span class="author-self">Jialiang Wang</span>, Zeke Xie, Junjun Jiang, Xiangyang Ji
+              </p>
+              <p class="pub-venue">
+                International Conference on Learning Representations <span class="venue-abbr">(ICLR 2024)</span>
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-<h2>Publications</h2>
+    <!-- Education -->
+    <section id="education" class="monograph-section" aria-labelledby="heading-education">
+      <div class="section-grid">
+        <div class="section-rail">
+          <h2 id="heading-education" class="section-heading">Education</h2>
+        </div>
 
-<table id="tbPublications" width="100%">
-<tbody>
-	<tr>
-	<p>* denotes equal contribution</p>
-	</tr>
+        <ol class="edu-list">
+          <li class="edu-item">
+            <div class="edu-logo">
+              <img src="experience/cityu.png" alt="City University of Hong Kong logo" width="292" height="173" loading="lazy">
+            </div>
+            <div class="edu-info">
+              <p class="edu-school">City University of Hong Kong</p>
+              <p class="edu-degree">Ph.D. in Electronic Engineering</p>
+            </div>
+            <span class="edu-date">Sep. 2025 - present</span>
+          </li>
 
-	<tr>
-		<td width="280">
-		<img src="figs/icml2026.png" width="250px" height="130" style="box-shadow: 4px 4px 8px #888">
-		</td>				
-		<td>
-		<p class="p-large"><b>Unbiased Alignment for Large Language Models with Noisy Preferences</b></p>
-		<p><i><b>Jialiang Wang</b>, Xianming Liu, Xiong Zhou, Hui Liu, Haoliang Li</i></p>
-		<p>International Conference on Machine Learninqg <b>(ICML 2026)</b> </p>
-		</td>
-	</tr>
+          <li class="edu-item">
+            <div class="edu-logo">
+              <img src="experience/hit.png" alt="Harbin Institute of Technology logo" width="254" height="219" loading="lazy">
+            </div>
+            <div class="edu-info">
+              <p class="edu-school">Harbin Institute of Technology</p>
+              <p class="edu-degree">Ph.D. in Computer Science and Technology</p>
+            </div>
+            <span class="edu-date">Sep. 2023 - present</span>
+          </li>
 
-	<tr>
-		<td width="280">
-		<img src="figs/cvpr2026.png" width="250px" height="130" style="box-shadow: 4px 4px 8px #888">
-		</td>				
-		<td>
-		<p class="p-large"><b>Beyond Heuristic Prompting: A Concept-Guided Bayesian Framework for Zero-Shot Image Recognition</b></p>
-		<p><i>Hui Liu, Kecheng Chen, <b>Jialiang Wang</b>, Xianming Liu, Wenya Wang, Haoliang Li</i></p>
-		<p>The Conference on Computer Vision and Pattern Recognition <b>(CVPR 2026)</b> </p>
-		</td>
-	</tr>
+          <li class="edu-item">
+            <div class="edu-logo">
+              <img src="experience/dut.png" alt="Dalian University of Technology logo" width="287" height="287" loading="lazy">
+            </div>
+            <div class="edu-info">
+              <p class="edu-school">Dalian University of Technology</p>
+              <p class="edu-degree">B.Eng. in Software Engineering</p>
+            </div>
+            <span class="edu-date">Sep. 2019 - Jun. 2023</span>
+          </li>
+        </ol>
+      </div>
+    </section>
 
-	<tr>
-		<td width="280">
-		<img src="figs/vbl.png" width="250px" height="130" style="box-shadow: 4px 4px 8px #888">
-		</td>				
-		<td>
-		<p class="p-large"><b>Variation-Bounded Loss for Noise-Tolerant Learning</b></p>
-		<p><i><b>Jialiang Wang*</b>, Xiong Zhou*, Xianming Liu, Gangfeng Hu, Deming Zhai, Junjun Jiang, Xiangyang Ji, Haoliang Li</i></p>
-		<p>The AAAI Conference on Artificial Intelligence <b>(AAAI 2026)</b> </p>
-		</td>
-	</tr>
+    <!-- Services -->
+    <section id="services" class="monograph-section" aria-labelledby="heading-services">
+      <div class="section-grid">
+        <div class="section-rail">
+          <h2 id="heading-services" class="section-heading">Services</h2>
+        </div>
 
-	<tr>
-		<td width="280">
-		<img src="figs/jal.png" width="250px" height="130" style="box-shadow: 4px 4px 8px #888">
-		</td>				
-		<td>
-		<p class="p-large"><b>Joint Asymmetric Loss for Learning with Noisy Labels</b></p>
-		<p><i><b>Jialiang Wang</b>, Xianming Liu, Xiong Zhou, Gangfeng Hu, Deming Zhai, JunJun Jiang, Xiangyang Ji</i></p>
-		<p>International Conference on Computer Vision <b>(ICCV 2025)</b> </p>
-		</td>
-	</tr>
+        <ul class="ledger-list">
+          <li class="ledger-item">
+            <span class="ledger-main">ICML 2026 Gold Reviewer</span>
+            <span class="ledger-meta">2026</span>
+          </li>
+          <li class="ledger-item">
+            <span class="ledger-main">Reviewer: NeurIPS, ICLR, ICML, etc.</span>
+            <span class="ledger-meta">Ongoing</span>
+          </li>
+        </ul>
+      </div>
+    </section>
 
-	<tr>
-		<td width="280">
-		<img src="figs/eps-softmax.png" width="250px" height="130" style="box-shadow: 4px 4px 8px #888">
-		</td>				
-		<td>
-		<p class="p-large"><b>\(\epsilon\)-Softmax: Approximating One-Hot Vectors for Mitigating Label Noise</b></p>
-		<p><i><b>Jialiang Wang*</b>, Xiong Zhou*, Deming Zhai, Junjun Jiang, Xiangyang Ji, Xianming Liu</i></p>
-		<p>Annual Conference on Neural Information Processing Systems <b>(NeurIPS 2024)</b> </p>
-		</td>
-	</tr>
+    <!-- Selected Awards -->
+    <section id="awards" class="monograph-section" aria-labelledby="heading-awards">
+      <div class="section-grid">
+        <div class="section-rail">
+          <h2 id="heading-awards" class="section-heading">Selected Awards</h2>
+        </div>
 
-	<tr>
-		<td width="280">
-		<img src="figs/vpl.png" width="250px" height="130" style="box-shadow: 4px 4px 8px #888">
-		</td>				
-		<td>
-		<p class="p-large"><b>Variance-enlarged Poisson Learning for Graph-based Semi-Supervised Learning with Extremely Sparse Labeled Data</b></p>
-		<p><i>Xiong Zhou, Xianming Liu, Hao Yu, <b>Jialiang Wang</b>, Zeke Xie, Junjun Jiang, Xiangyang Ji</i></p>
-		<p>International Conference on Learning Representations <b>(ICLR 2024)</b></p>
-		</td>
-	</tr>
-	
-	
+        <ul class="ledger-list">
+          <li class="ledger-item">
+            <span class="ledger-main">China National Scholarship</span>
+            <span class="ledger-meta">2026</span>
+          </li>
+          <li class="ledger-item">
+            <span class="ledger-main">Tencent Scholarship</span>
+            <span class="ledger-meta">2025</span>
+          </li>
+          <li class="ledger-item">
+            <span class="ledger-main">Outstanding graduate of Dalian University of Technology</span>
+            <span class="ledger-meta">2023</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
 
-</tbody>
-</table>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Jialiang Wang</p>
+      <div class="footer-right">
+        <p>Last update: Nov. 2026</p>
+        <a class="back-to-top" href="#top" aria-label="Back to top">
+          <span>Top</span>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m18 15-6-6-6 6"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
 
-<h2>Services</h2>
-<ul>
-
-    <li>Reviewer: NeurIPS, ICLR, ICML, etc.</li>
-	<li>ICML 2026 Gold Reviewer</li>
-
-</ul>
-
-
-
-<h2>Selected Awards</h2>
-<ul>
-    <li>Outstanding graduate of Dalian University of Technology, 2023</li>
-	<li>Tencent Scholarship, 2025</li>
-</ul>
-
-<br>
-<p style="text-align: right;">Last update: Jun. 2026</p>
-
-</div>
-</body></html>
-
-
+  <!-- Publication Figure Lightbox -->
+  <dialog id="figure-dialog" class="figure-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-shell">
+      <div class="dialog-bar">
+        <p id="dialog-venue" class="dialog-venue"></p>
+        <button id="dialog-close" class="dialog-close" type="button" aria-label="Close figure preview">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <div class="dialog-stage">
+        <img id="dialog-img" alt="">
+      </div>
+      <div class="dialog-caption">
+        <p id="dialog-title" class="dialog-title"></p>
+        <p id="dialog-authors" class="dialog-authors"></p>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
