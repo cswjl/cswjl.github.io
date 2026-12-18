@@ -687,7 +687,8 @@ a:hover {
   text-underline-offset: 2.5px;
 }
 
-.pub-venue {
+.pub-venue,
+.pub-note {
   margin: 0.55rem 0 0;
   font-size: var(--text-sm);
   line-height: 1.5;
